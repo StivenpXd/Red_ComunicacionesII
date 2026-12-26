@@ -1,0 +1,17 @@
+GRUPO 3 - Respaldo del proyecto final de Comunicaciones II
+
+01_Simulacion     archivo .pkt (agregarlo)
+02_Configuraciones  R1_config.txt y R2_config.txt
+03_Evidencias     capturas por prueba, T1 a T9
+04_Servicios      index.html y datos de correo y equipos
+
+Reconstruccion
+1. En Packet Tracer: dos routers 2911, dos switches 2960, dos PC y un Server.
+2. Cableado: PC1 Fa0-S1 Fa0/1; PC2 Fa0-S1 Fa0/2; S1 G0/1-R1 G0/0;
+   R1 G0/1-R2 G0/1 (cruzado); R2 G0/0-S2 G0/1; S2 Fa0/1-SERVER Fa0.
+   Consola: PC1 RS232-R1; PC2 RS232-R2. Los switches usan configuracion por defecto.
+3. Pegar cada configuracion en modo de configuracion global.
+4. Ejecutar "no shutdown" en G0/0 y G0/1 (el archivo no incluye ese comando).
+5. Las llaves RSA no se exportan: ejecutar "crypto key generate rsa" (2048).
+6. Definir de nuevo las claves si no se conocen: "enable secret" y "username admin secret".
+7. Configurar PC y servidor segun 04_Servicios y guardar con "write memory".
