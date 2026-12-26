@@ -1,0 +1,14 @@
+SERVIDOR (Server-PT, puerto FastEthernet0)
+IPv4 10.10.3.34 / 255.255.255.240, puerta 10.10.3.33
+IPv6 fd48:7277:3572:320::10/64, puerta fd48:7277:3572:320::1
+HTTP: On, TCP 80, archivo index.html
+EMAIL: SMTP On (TCP 25), POP3 On (TCP 110), dominio grupo3.com
+Cuentas de prueba: usuarioa, usuariob (contrasenas no incluidas)
+
+PC1 (FastEthernet0)  cuenta usuarioa@grupo3.com
+IPv4 10.10.3.10 / 255.255.255.224, puerta 10.10.3.1
+IPv6 fd48:7277:3572:310::10/64, puerta fd48:7277:3572:310::1
+
+PC2 (FastEthernet0)  cuenta usuariob@grupo3.com
+IPv4 10.10.3.11 / 255.255.255.224, puerta 10.10.3.1
+IPv6 fd48:7277:3572:310::11/64, puerta fd48:7277:3572:310::1
