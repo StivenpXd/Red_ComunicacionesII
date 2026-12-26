@@ -1,7 +1,7 @@
 # Red_ComunicacionesII
 Construccion de un red y concexiones
 
-Diseño y simulación de una red - Comunicaciones II
+***Diseño y simulación de una red - Comunicaciones II
 
 Proyecto final de Comunicaciones II, Ingeniería de Sistemas y Computación, Universidad Tecnológica de Pereira (2026).
 
